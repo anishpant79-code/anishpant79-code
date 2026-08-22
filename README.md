@@ -1,16 +1,21 @@
-## Hi there 👋
+Hi, I'm Anish 👋
 
-<!--
-**anishpant79-code/anishpant79-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 CSE Student
 
-Here are some ideas to get you started:
+I'm currently learning, experimenting, and building projects to improve my programming and problem-solving skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠️ What I'm Working On
+
+Building projects and learning new technologies as I explore different areas of computer science.
+
+📂 Projects
+
+I use this profile to share projects, experiments, and things I build while learning.
+
+📈 Learning & Improving
+
+I'm continuously exploring new technologies and working on projects to strengthen my understanding of computer science and software development.
+
+🔗 Connect With Me
+
+[LinkedIn](https://www.linkedin.com/in/anish-pant-498268410/)

@@ -1,4 +1,4 @@
-Hi, I'm Anish 👋
+Hi, I'm Anish Pant 👋
 
 🎓 CSE Student
 

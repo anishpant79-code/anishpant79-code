@@ -1,6 +1,6 @@
 Hi, I'm Anish Pant 👋
 
-🎓 CSE Student
+🎓 AIML Student
 
 I'm currently learning, experimenting, and building projects to improve my programming and problem-solving skills.
 

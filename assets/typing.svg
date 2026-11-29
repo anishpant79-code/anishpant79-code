@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 42" width="640" height="42">
+  <style>
+    .line {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 15px;
+      font-weight: 500;
+      fill: #6fa882;
+      opacity: 0;
+    }
+    .l1 { animation: slide1 9s ease infinite; }
+    .l2 { animation: slide2 9s ease infinite; }
+    .l3 { animation: slide3 9s ease infinite; }
+    @keyframes slide1 {
+      0%, 2%   { opacity: 0; transform: translateY(5px); }
+      6%, 28%  { opacity: 1; transform: translateY(0); }
+      31%, 100% { opacity: 0; transform: translateY(-4px); }
+    }
+    @keyframes slide2 {
+      0%, 33%  { opacity: 0; transform: translateY(5px); }
+      37%, 61% { opacity: 1; transform: translateY(0); }
+      64%, 100% { opacity: 0; transform: translateY(-4px); }
+    }
+    @keyframes slide3 {
+      0%, 66%  { opacity: 0; transform: translateY(5px); }
+      70%, 94% { opacity: 1; transform: translateY(0); }
+      97%, 100% { opacity: 0; transform: translateY(-4px); }
+    }
+  </style>
+  <text x="50%" y="26" text-anchor="middle" class="line l1">&gt; B.Tech AI &amp; ML Student · Learning by Building</text>
+  <text x="50%" y="26" text-anchor="middle" class="line l2">&gt; Full-Stack JavaScript, React, Node.js &amp; MongoDB</text>
+  <text x="50%" y="26" text-anchor="middle" class="line l3">&gt; Building AI-powered platforms &amp; hackathon projects</text>
+</svg>

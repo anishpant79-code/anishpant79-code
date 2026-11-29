@@ -1,36 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 160" width="840" height="160">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 176" width="840" height="176">
   <defs>
     <style>
-      .head { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 14px; font-weight: 700; fill: #7ec296; }
-      .anchor { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 13px; font-weight: 600; fill: #7ec296; }
-      .item { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 13px; fill: #d4d4d8; }
+      .head { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 16.5px; font-weight: 700; fill: #7ec296; }
+      .anchor { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 14.5px; font-weight: 600; fill: #7ec296; }
+      .item { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 14.5px; fill: #d4d4d8; }
     </style>
   </defs>
 
-  <rect x="1" y="1" width="410" height="158" rx="12" fill="#181a1d" stroke="#2d3239" />
-  <text x="22" y="30" class="head">Active Engineering</text>
+  <rect x="1" y="1" width="410" height="174" rx="12" fill="#181a1d" stroke="#2d3239" />
+  <text x="22" y="34" class="head">Active Engineering</text>
 
-  <circle cx="26" cy="59" r="3" fill="#7ec296" />
-  <text x="38" y="63" class="anchor">MTrack</text>
-  <text x="90" y="63" class="item">— AI financial intelligence &amp; verification</text>
+  <circle cx="26" cy="67" r="3" fill="#7ec296" />
+  <text x="38" y="72" class="anchor">MTrack</text>
+  <text x="96" y="72" class="item">— AI financial claim verification</text>
 
-  <circle cx="26" cy="91" r="3" fill="#7ec296" />
-  <text x="38" y="95" class="anchor">Fhasal</text>
-  <text x="86" y="95" class="item">— NASA Space Apps agri decision support</text>
+  <circle cx="26" cy="102" r="3" fill="#7ec296" />
+  <text x="38" y="107" class="anchor">Fhasal</text>
+  <text x="90" y="107" class="item">— NASA Space Apps agri intelligence</text>
 
-  <circle cx="26" cy="123" r="3" fill="#7ec296" />
-  <text x="38" y="127" class="anchor">Forever</text>
-  <text x="93" y="127" class="item">— Full-stack React &amp; MongoDB store</text>
+  <circle cx="26" cy="137" r="3" fill="#7ec296" />
+  <text x="38" y="142" class="anchor">Forever</text>
+  <text x="98" y="142" class="item">— Full-stack React &amp; MongoDB store</text>
 
-  <rect x="429" y="1" width="410" height="158" rx="12" fill="#181a1d" stroke="#2d3239" />
-  <text x="450" y="30" class="head">Learning &amp; Exploration</text>
+  <rect x="429" y="1" width="410" height="174" rx="12" fill="#181a1d" stroke="#2d3239" />
+  <text x="450" y="34" class="head">Learning &amp; Exploration</text>
 
-  <circle cx="454" cy="59" r="3" fill="#7ec296" />
-  <text x="466" y="63" class="item">Applied AI &amp; Machine Learning systems</text>
+  <circle cx="454" cy="67" r="3" fill="#7ec296" />
+  <text x="466" y="72" class="item">Applied AI &amp; Machine Learning systems</text>
 
-  <circle cx="454" cy="91" r="3" fill="#7ec296" />
-  <text x="466" y="95" class="item">Full-stack web architecture &amp; REST APIs</text>
+  <circle cx="454" cy="102" r="3" fill="#7ec296" />
+  <text x="466" y="107" class="item">Full-stack web apps &amp; REST APIs</text>
 
-  <circle cx="454" cy="123" r="3" fill="#7ec296" />
-  <text x="466" y="127" class="item">Hackathons &amp; collaborative OSS builds</text>
+  <circle cx="454" cy="137" r="3" fill="#7ec296" />
+  <text x="466" y="142" class="item">Hackathons &amp; collaborative OSS builds</text>
 </svg>

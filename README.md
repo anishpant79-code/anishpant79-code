@@ -9,10 +9,10 @@
   <img src="./assets/typing.svg" alt="Animated Role Subtitle" />
 
   <p>
-    <a href="https://www.linkedin.com/in/anish-pant-498268410/"><img src="https://img.shields.io/badge/LinkedIn-3b5978?style=flat-square&logo=linkedin&logoColor=f3f2ee" alt="LinkedIn" /></a>
-    <a href="https://x.com/AnishPant91"><img src="https://img.shields.io/badge/X%20%2F%20Twitter-1d2024?style=flat-square&logo=x&logoColor=f3f2ee" alt="X / Twitter" /></a>
-    <a href="mailto:anishpant79@gmail.com"><img src="https://img.shields.io/badge/Email-8f4f39?style=flat-square&logo=gmail&logoColor=f3f2ee" alt="Email" /></a>
-    <a href="https://github.com/anishpant79-code?tab=repositories"><img src="https://img.shields.io/badge/Repositories-3f6b4e?style=flat-square&logo=github&logoColor=f3f2ee" alt="Repositories" /></a>
+    <a href="https://www.linkedin.com/in/anish-pant-498268410/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-linkedin-light.svg" /><img alt="LinkedIn" src="./assets/btn-linkedin-dark.svg" /></picture></a>&nbsp;&nbsp;&nbsp;
+    <a href="https://x.com/AnishPant91"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-x-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-x-light.svg" /><img alt="X / Twitter" src="./assets/btn-x-dark.svg" /></picture></a>&nbsp;&nbsp;&nbsp;
+    <a href="mailto:anishpant79@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-email-light.svg" /><img alt="Email" src="./assets/btn-email-dark.svg" /></picture></a>&nbsp;&nbsp;&nbsp;
+    <a href="https://github.com/anishpant79-code?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-repos-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-repos-light.svg" /><img alt="Repositories" src="./assets/btn-repos-dark.svg" /></picture></a>
   </p>
 
   <img src="./assets/divider.svg" alt="Animated Divider" width="100%" />

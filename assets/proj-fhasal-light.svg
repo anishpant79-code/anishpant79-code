@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 132" width="410" height="132">
+  <rect x="1" y="1" width="408" height="130" rx="12" fill="#f2f0ea" stroke="#e0ddd4" />
+  <path d="M1 13 A12 12 0 0 1 13 1 H397 A12 12 0 0 1 409 13 V5 H1 Z" fill="#41648a" />
+  <text x="20" y="34" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#365578">Fhasal</text>
+  <text x="390" y="34" text-anchor="end" font-family="ui-monospace, monospace" font-size="11" fill="#41648a">↗ repo</text>
+  <text x="20" y="59" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="12.5" fill="#44403c">NASA Space Apps Challenge — farmer-focused</text>
+  <text x="20" y="77" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="12.5" fill="#44403c">environmental intelligence &amp; decision-support tool.</text>
+  <rect x="20" y="96" width="84" height="22" rx="6" fill="#e5eaf0" stroke="#c8d3de" />
+  <text x="62" y="111" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#365578">JavaScript</text>
+  <rect x="112" y="96" width="96" height="22" rx="6" fill="#e6ebe7" stroke="#c8d5cc" />
+  <text x="160" y="111" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#32593f">Space Apps</text>
+</svg>

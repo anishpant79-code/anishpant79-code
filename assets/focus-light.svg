@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 160" width="840" height="160">
+  <defs>
+    <style>
+      .head { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 14px; font-weight: 700; }
+      .item-b { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 13px; font-weight: 600; }
+      .item-t { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 13px; fill: #44403c; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="410" height="158" rx="12" fill="#f2f0ea" stroke="#e0ddd4" />
+  <text x="22" y="30" class="head" fill="#3f6b4e">Active Engineering</text>
+
+  <circle cx="26" cy="59" r="3" fill="#3f6b4e" />
+  <text x="38" y="63" class="item-b" fill="#32593f">MTrack</text>
+  <text x="90" y="63" class="item-t">— AI financial intelligence &amp; verification</text>
+
+  <circle cx="26" cy="91" r="3" fill="#41648a" />
+  <text x="38" y="95" class="item-b" fill="#365578">Fhasal</text>
+  <text x="86" y="95" class="item-t">— NASA Space Apps agri decision support</text>
+
+  <circle cx="26" cy="123" r="3" fill="#a6573a" />
+  <text x="38" y="127" class="item-b" fill="#91482d">Forever</text>
+  <text x="93" y="127" class="item-t">— Full-stack React &amp; MongoDB store</text>
+
+  <rect x="429" y="1" width="410" height="158" rx="12" fill="#f2f0ea" stroke="#e0ddd4" />
+  <text x="450" y="30" class="head" fill="#8c6830">Learning &amp; Exploration</text>
+
+  <circle cx="454" cy="59" r="3" fill="#8c6830" />
+  <text x="466" y="63" class="item-t">Applied AI &amp; Machine Learning systems</text>
+
+  <circle cx="454" cy="91" r="3" fill="#8c6830" />
+  <text x="466" y="95" class="item-t">Full-stack web architecture &amp; REST APIs</text>
+
+  <circle cx="454" cy="123" r="3" fill="#8c6830" />
+  <text x="466" y="127" class="item-t">Hackathons &amp; collaborative OSS builds</text>
+</svg>

@@ -2,20 +2,25 @@
   <defs>
     <linearGradient id="bgDark" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#16181a" />
-      <stop offset="100%" stop-color="#1d2023" />
+      <stop offset="100%" stop-color="#1f2326" />
     </linearGradient>
     <radialGradient id="orbSage" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#6fa882" stop-opacity="0.16" />
+      <stop offset="0%" stop-color="#6fa882" stop-opacity="0.18" />
       <stop offset="100%" stop-color="#6fa882" stop-opacity="0" />
     </radialGradient>
     <radialGradient id="orbWarm" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#c29b61" stop-opacity="0.10" />
-      <stop offset="100%" stop-color="#c29b61" stop-opacity="0" />
+      <stop offset="0%" stop-color="#cfa970" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#cfa970" stop-opacity="0" />
     </radialGradient>
     <linearGradient id="sheenGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
-      <stop offset="50%" stop-color="#fffcf5" stop-opacity="0.045" />
+      <stop offset="50%" stop-color="#fffcf5" stop-opacity="0.05" />
       <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#faf8f3" />
+      <stop offset="65%" stop-color="#e3eee6" />
+      <stop offset="100%" stop-color="#cfa970" />
     </linearGradient>
     <pattern id="dotsDark" width="24" height="24" patternUnits="userSpaceOnUse">
       <circle cx="12" cy="12" r="1" fill="#ffffff" fill-opacity="0.06" />
@@ -51,23 +56,23 @@
       <animate attributeName="x" values="-320;-320;1050;1050" keyTimes="0;0.45;0.8;1" dur="8s" repeatCount="indefinite" />
     </rect>
   </g>
-  <rect x="1" y="1" width="838" height="214" rx="14" fill="none" stroke="#2e333a" stroke-width="1" />
+  <rect x="1" y="1" width="838" height="214" rx="14" fill="none" stroke="#30363e" stroke-width="1" />
 
   <g class="fade1">
-    <circle cx="44" cy="52" r="4" fill="#6fa882" class="pulse" />
-    <circle cx="44" cy="52" r="4" fill="#6fa882" />
-    <text x="58" y="56" class="sans" font-size="13" font-weight="500" fill="#b4b4bc">Open to internships, hackathons &amp; OSS collaborations</text>
-    <rect x="692" y="38" width="110" height="24" rx="12" fill="#ffffff" fill-opacity="0.04" stroke="#32373e" />
-    <text x="747" y="54" text-anchor="middle" class="mono" font-size="11" fill="#b4b4bc" letter-spacing="0.5">INDIA · IST</text>
+    <circle cx="44" cy="52" r="4" fill="#7ec296" class="pulse" />
+    <circle cx="44" cy="52" r="4" fill="#7ec296" />
+    <text x="58" y="56" class="sans" font-size="13" font-weight="500" fill="#d4d4d8">Open to internships, hackathons &amp; OSS collaborations</text>
+    <rect x="692" y="38" width="110" height="24" rx="12" fill="#cfa970" fill-opacity="0.1" stroke="#cfa970" stroke-opacity="0.35" />
+    <text x="747" y="54" text-anchor="middle" class="mono" font-size="11" fill="#e2c28e" letter-spacing="0.5">INDIA · IST</text>
   </g>
 
   <g class="fade2">
-    <text x="40" y="118" class="sans" font-size="40" font-weight="700" fill="#f5f5f4" letter-spacing="-1">Anish Pant</text>
+    <text x="40" y="118" class="sans" font-size="40" font-weight="700" fill="url(#titleGrad)" letter-spacing="-1">Anish Pant</text>
   </g>
 
   <g class="fade3">
-    <text x="40" y="156" class="mono" font-size="14" fill="#7fb992" font-weight="600">~/dev</text>
-    <text x="92" y="156" class="mono" font-size="14" fill="#a1a1aa">B.Tech AI &amp; ML student · building intelligent &amp; full-stack web apps</text>
-    <rect x="652" y="143" width="8" height="15" rx="1" fill="#7fb992" class="blink" />
+    <text x="40" y="156" class="mono" font-size="14" fill="#7ec296" font-weight="600">~/dev</text>
+    <text x="92" y="156" class="mono" font-size="14" fill="#d4d4d8">B.Tech AI &amp; ML student · building intelligent &amp; full-stack web apps</text>
+    <rect x="652" y="143" width="8" height="15" rx="1" fill="#7ec296" class="blink" />
   </g>
 </svg>

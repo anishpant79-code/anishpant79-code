@@ -86,21 +86,12 @@
     </td>
   </tr>
   <tr>
-    <td width="50%">
+    <td colspan="2">
       <a href="https://github.com/anishpant79-code/Forever-FullStack-Ecommerce">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/proj-forever-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/proj-forever-light.svg" />
-          <img alt="Forever-FullStack-Ecommerce" src="./assets/proj-forever-dark.svg" width="100%" />
-        </picture>
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/anishpant79-code/Tomato-Food-Delivery">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/proj-tomato-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/proj-tomato-light.svg" />
-          <img alt="Tomato-Food-Delivery" src="./assets/proj-tomato-dark.svg" width="100%" />
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/proj-forever-wide-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/proj-forever-wide-light.svg" />
+          <img alt="Forever-FullStack-Ecommerce" src="./assets/proj-forever-wide-dark.svg" width="100%" />
         </picture>
       </a>
     </td>
@@ -110,7 +101,11 @@
 ### `07` Contribution Activity
 
 <div align="center">
-  <img src="./assets/snake-preview.svg" alt="Contribution Snake" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anishpant79-code/anishpant79-code/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/anishpant79-code/anishpant79-code/output/github-snake.svg" />
+    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/anishpant79-code/anishpant79-code/output/github-snake-dark.svg" width="100%" />
+  </picture>
 </div>
 
 <details>
